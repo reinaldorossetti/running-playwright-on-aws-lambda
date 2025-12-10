@@ -10,6 +10,6 @@
   "dependencies": {
     "jest": "27.0.6",
     "jest-playwright-preset": "1.7.0",
-    "playwright": "1.14.0"
+    "playwright": "1.55.1"
   }
 }
